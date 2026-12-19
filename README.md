@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@simonw](https://github.com/simonw) in [simonw/sqlite-utils](https://github.com/simonw/sqlite-utils).** Imported under the **Apache-2.0** license with the original commit history, license, and credits preserved.
-
----
-
 # sqlite-utils
 
 [![PyPI](https://img.shields.io/pypi/v/sqlite-utils.svg)](https://pypi.org/project/sqlite-utils/)
